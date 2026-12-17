@@ -4,11 +4,12 @@
 -- Título: Extrayendo métricas clave con SQL
 -- =============================================
 
--- Creación de la base de datos
-CREATE DATABASE Ventas_Tech_DB;
+IF DB_ID('Ventas_Tech_DB') IS NULL
+BEGIN
+    CREATE DATABASE Ventas_Tech_DB;
+END;
 GO
 
--- Selección de la base de datos
 USE Ventas_Tech_DB;
 GO
 
